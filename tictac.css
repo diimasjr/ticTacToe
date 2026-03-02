@@ -1,0 +1,51 @@
+/* Definição do tipo da fonte e alinhamento */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+/* estilização do <hr> linha horizontal */
+hr{
+    width: 500px;
+    height: 2px;
+    background-color: #000000;
+}
+
+#tab{
+    width: 450px;
+    height:450px;
+    
+    /* background-color: #808080; */
+    /* Faz o deslocamento p/ centro*/
+    margin: 0 auto;
+    /* Tab torna-se um elemento flex */ 
+    display: flex; 
+    /* Faz a quebra da linha */
+    flex-wrap:wrap;
+}
+
+/* é uma classe CSS */
+.quadro{
+    
+    width: 147px;
+    height: 147px;
+    font-size: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center
+    
+}
+
+.linha_horizontal{
+    border-bottom: 3px solid black;
+}
+
+.linha_vertical{
+    border-right: 3px solid black;
+}
+
+.ganhador{
+    background-color: lightgray;
+    color: red;
+}
+
